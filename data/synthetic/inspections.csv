@@ -1,0 +1,144 @@
+asset_id,inspection_date,condition_score,finding,data_classification
+NSW-S6-01,2023-10-10,2,"Significant wear, repair needed",Synthetic engineering data
+NSW-S8-01,2023-10-13,1,"Failed or unsafe, replace",Synthetic engineering data
+NSW-S1-01,2023-10-23,3,"Moderate wear, monitor",Synthetic engineering data
+QWS-S1-01,2023-10-29,4,Minor wear,Synthetic engineering data
+UPS-S7-01,2023-12-08,3,"Moderate wear, monitor",Synthetic engineering data
+VDS-S8-01,2024-02-01,3,"Moderate wear, monitor",Synthetic engineering data
+PWR-S7-01,2024-02-19,3,"Moderate wear, monitor",Synthetic engineering data
+VDS-S5-01,2024-02-19,1,"Failed or unsafe, replace",Synthetic engineering data
+VMS-S7-01,2024-03-11,5,No defects,Synthetic engineering data
+FOC-S1-01,2024-06-01,5,No defects,Synthetic engineering data
+VDS-S7-01,2024-06-17,5,No defects,Synthetic engineering data
+NSW-S2-01,2024-07-03,2,"Significant wear, repair needed",Synthetic engineering data
+UPS-S4-01,2024-07-10,3,"Moderate wear, monitor",Synthetic engineering data
+VDS-S4-01,2024-07-15,5,No defects,Synthetic engineering data
+VDS-S2-01,2024-07-24,4,Minor wear,Synthetic engineering data
+NSW-S7-01,2024-07-27,3,"Moderate wear, monitor",Synthetic engineering data
+PWR-S1-01,2024-08-09,4,Minor wear,Synthetic engineering data
+QWS-S8-01,2024-09-06,2,"Significant wear, repair needed",Synthetic engineering data
+PWR-S4-01,2024-09-22,5,No defects,Synthetic engineering data
+UPS-S2-01,2024-09-27,5,No defects,Synthetic engineering data
+VDS-S1-01,2024-09-28,4,Minor wear,Synthetic engineering data
+QWS-S1-01,2024-09-29,4,Minor wear,Synthetic engineering data
+NSW-S4-01,2024-09-30,2,"Significant wear, repair needed",Synthetic engineering data
+NSW-S9-01,2024-10-03,2,"Significant wear, repair needed",Synthetic engineering data
+NSW-S1-01,2024-10-07,3,"Moderate wear, monitor",Synthetic engineering data
+UPS-S9-01,2024-10-15,2,"Significant wear, repair needed",Synthetic engineering data
+VDS-S9-01,2024-10-23,2,"Significant wear, repair needed",Synthetic engineering data
+NSW-S6-01,2024-10-29,1,"Failed or unsafe, replace",Synthetic engineering data
+NSW-S8-01,2024-11-06,1,"Failed or unsafe, replace",Synthetic engineering data
+PWR-S9-01,2024-11-21,5,No defects,Synthetic engineering data
+UPS-S1-01,2024-11-27,4,Minor wear,Synthetic engineering data
+FOC-S4-01,2024-11-28,4,Minor wear,Synthetic engineering data
+VMS-S4-01,2024-12-02,4,Minor wear,Synthetic engineering data
+UPS-S7-01,2025-01-01,3,"Moderate wear, monitor",Synthetic engineering data
+VMS-S7-01,2025-02-08,4,Minor wear,Synthetic engineering data
+PWR-S7-01,2025-02-10,3,"Moderate wear, monitor",Synthetic engineering data
+VDS-S8-01,2025-02-21,3,"Moderate wear, monitor",Synthetic engineering data
+VMS-S1-01,2025-03-03,4,Minor wear,Synthetic engineering data
+VDS-S5-01,2025-03-04,1,"Failed or unsafe, replace",Synthetic engineering data
+FOC-S1-01,2025-05-12,4,Minor wear,Synthetic engineering data
+CAM-S8-01,2025-05-21,2,"Significant wear, repair needed",Synthetic engineering data
+VMS-S9-01,2025-06-17,5,No defects,Synthetic engineering data
+VDS-S7-01,2025-06-22,5,No defects,Synthetic engineering data
+NSW-S2-01,2025-06-23,2,"Significant wear, repair needed",Synthetic engineering data
+CAM-S7-01,2025-07-09,3,"Moderate wear, monitor",Synthetic engineering data
+UPS-S4-01,2025-07-09,3,"Moderate wear, monitor",Synthetic engineering data
+VDS-S2-01,2025-07-12,4,Minor wear,Synthetic engineering data
+PWR-S1-01,2025-07-14,4,Minor wear,Synthetic engineering data
+CAM-S3-01,2025-07-25,5,No defects,Synthetic engineering data
+VDS-S4-01,2025-08-02,5,No defects,Synthetic engineering data
+NSW-S7-01,2025-08-05,3,"Moderate wear, monitor",Synthetic engineering data
+CAM-S4-01,2025-08-29,4,Minor wear,Synthetic engineering data
+CAM-S2-01,2025-09-10,4,Minor wear,Synthetic engineering data
+CAM-S1-01,2025-09-14,5,No defects,Synthetic engineering data
+FOC-S7-01,2025-09-16,5,No defects,Synthetic engineering data
+NSW-S9-01,2025-09-16,2,"Significant wear, repair needed",Synthetic engineering data
+PWR-S4-01,2025-09-20,5,No defects,Synthetic engineering data
+UPS-S2-01,2025-09-25,5,No defects,Synthetic engineering data
+QWS-S8-01,2025-10-03,2,"Significant wear, repair needed",Synthetic engineering data
+VDS-S9-01,2025-10-05,1,"Failed or unsafe, replace",Synthetic engineering data
+CAM-S9-01,2025-10-07,3,"Moderate wear, monitor",Synthetic engineering data
+QWS-S1-01,2025-10-07,3,"Moderate wear, monitor",Synthetic engineering data
+NSW-S6-01,2025-10-08,1,"Failed or unsafe, replace",Synthetic engineering data
+NSW-S4-01,2025-10-09,1,"Failed or unsafe, replace",Synthetic engineering data
+VDS-S1-01,2025-10-11,4,Minor wear,Synthetic engineering data
+NSW-S1-01,2025-10-14,3,"Moderate wear, monitor",Synthetic engineering data
+UPS-S9-01,2025-10-15,2,"Significant wear, repair needed",Synthetic engineering data
+NSW-S8-01,2025-10-23,1,"Failed or unsafe, replace",Synthetic engineering data
+VDS-S3-01,2025-10-29,5,No defects,Synthetic engineering data
+VDS-S6-01,2025-11-02,5,No defects,Synthetic engineering data
+PWR-S9-01,2025-11-05,5,No defects,Synthetic engineering data
+VMS-S4-01,2025-11-15,4,Minor wear,Synthetic engineering data
+CAM-S5-01,2025-11-23,3,"Moderate wear, monitor",Synthetic engineering data
+CAM-S8-01,2025-12-06,2,"Significant wear, repair needed",Synthetic engineering data
+FOC-S4-01,2025-12-08,3,"Moderate wear, monitor",Synthetic engineering data
+UPS-S1-01,2025-12-14,4,Minor wear,Synthetic engineering data
+UPS-S7-01,2025-12-17,3,"Moderate wear, monitor",Synthetic engineering data
+CAM-S6-01,2025-12-20,5,No defects,Synthetic engineering data
+CAM-S3-01,2026-01-05,5,No defects,Synthetic engineering data
+CAM-S7-01,2026-01-12,3,"Moderate wear, monitor",Synthetic engineering data
+PWR-S7-01,2026-01-26,2,"Significant wear, repair needed",Synthetic engineering data
+VDS-S8-01,2026-02-03,3,"Moderate wear, monitor",Synthetic engineering data
+VMS-S7-01,2026-02-15,4,Minor wear,Synthetic engineering data
+VDS-S5-01,2026-02-20,1,"Failed or unsafe, replace",Synthetic engineering data
+CAB-S6-01,2026-03-03,2,"Significant wear, repair needed",Synthetic engineering data
+CAM-S2-01,2026-03-03,4,Minor wear,Synthetic engineering data
+CAM-S4-01,2026-03-04,4,Minor wear,Synthetic engineering data
+VMS-S1-01,2026-03-05,4,Minor wear,Synthetic engineering data
+CAB-S7-01,2026-03-06,5,No defects,Synthetic engineering data
+CAM-S9-01,2026-03-31,2,"Significant wear, repair needed",Synthetic engineering data
+CAM-S1-01,2026-04-08,5,No defects,Synthetic engineering data
+CAB-S2-01,2026-04-21,5,No defects,Synthetic engineering data
+CAB-S9-01,2026-04-26,5,No defects,Synthetic engineering data
+CAB-S4-01,2026-05-01,5,No defects,Synthetic engineering data
+CAM-S5-01,2026-05-16,3,"Moderate wear, monitor",Synthetic engineering data
+FOC-S1-01,2026-05-17,3,"Moderate wear, monitor",Synthetic engineering data
+CAM-S8-01,2026-05-27,2,"Significant wear, repair needed",Synthetic engineering data
+CAB-S8-01,2026-05-29,4,Minor wear,Synthetic engineering data
+VDS-S7-01,2026-06-01,4,Minor wear,Synthetic engineering data
+CAB-S1-01,2026-06-02,5,No defects,Synthetic engineering data
+CAB-S7-01,2026-06-02,5,No defects,Synthetic engineering data
+VMS-S9-01,2026-06-14,5,No defects,Synthetic engineering data
+CAM-S6-01,2026-06-18,5,No defects,Synthetic engineering data
+CAB-S6-01,2026-06-22,2,"Significant wear, repair needed",Synthetic engineering data
+NSW-S2-01,2026-06-22,1,"Failed or unsafe, replace",Synthetic engineering data
+CAM-S7-01,2026-07-05,3,"Moderate wear, monitor",Synthetic engineering data
+VDS-S4-01,2026-07-08,4,Minor wear,Synthetic engineering data
+CAM-S3-01,2026-07-09,5,No defects,Synthetic engineering data
+UPS-S4-01,2026-07-10,3,"Moderate wear, monitor",Synthetic engineering data
+VDS-S2-01,2026-07-10,4,Minor wear,Synthetic engineering data
+CAB-S4-01,2026-07-12,5,No defects,Synthetic engineering data
+NSW-S7-01,2026-07-17,2,"Significant wear, repair needed",Synthetic engineering data
+PWR-S1-01,2026-07-24,4,Minor wear,Synthetic engineering data
+CAB-S2-01,2026-08-02,5,No defects,Synthetic engineering data
+CAM-S2-01,2026-08-17,3,"Moderate wear, monitor",Synthetic engineering data
+CAB-S9-01,2026-08-20,5,No defects,Synthetic engineering data
+CAB-S1-01,2026-08-23,5,No defects,Synthetic engineering data
+CAM-S4-01,2026-08-28,3,"Moderate wear, monitor",Synthetic engineering data
+CAB-S8-01,2026-08-30,4,Minor wear,Synthetic engineering data
+CAB-S6-01,2026-09-03,1,"Failed or unsafe, replace",Synthetic engineering data
+CAB-S7-01,2026-09-06,5,No defects,Synthetic engineering data
+PWR-S4-01,2026-09-09,4,Minor wear,Synthetic engineering data
+QWS-S8-01,2026-09-10,1,"Failed or unsafe, replace",Synthetic engineering data
+FOC-S7-01,2026-09-13,5,No defects,Synthetic engineering data
+UPS-S2-01,2026-09-14,5,No defects,Synthetic engineering data
+CAM-S9-01,2026-09-16,2,"Significant wear, repair needed",Synthetic engineering data
+NSW-S4-01,2026-09-21,1,"Failed or unsafe, replace",Synthetic engineering data
+NSW-S9-01,2026-09-22,2,"Significant wear, repair needed",Synthetic engineering data
+CAM-S1-01,2026-09-24,4,Minor wear,Synthetic engineering data
+VDS-S1-01,2026-09-29,4,Minor wear,Synthetic engineering data
+VDS-S9-01,2026-10-04,1,"Failed or unsafe, replace",Synthetic engineering data
+VDS-S3-01,2026-10-07,4,Minor wear,Synthetic engineering data
+UPS-S9-01,2026-10-15,2,"Significant wear, repair needed",Synthetic engineering data
+CAB-S4-01,2026-10-22,4,Minor wear,Synthetic engineering data
+CAB-S2-01,2026-10-27,5,No defects,Synthetic engineering data
+CAB-S9-01,2026-11-03,4,Minor wear,Synthetic engineering data
+CAM-S5-01,2026-11-06,3,"Moderate wear, monitor",Synthetic engineering data
+PWR-S9-01,2026-11-06,5,No defects,Synthetic engineering data
+CAB-S8-01,2026-11-07,4,Minor wear,Synthetic engineering data
+CAB-S1-01,2026-11-13,5,No defects,Synthetic engineering data
+FOC-S4-01,2026-11-19,3,"Moderate wear, monitor",Synthetic engineering data
+CAM-S6-01,2026-11-25,4,Minor wear,Synthetic engineering data
+UPS-S1-01,2026-11-28,3,"Moderate wear, monitor",Synthetic engineering data

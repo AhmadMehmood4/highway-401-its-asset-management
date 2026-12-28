@@ -1,0 +1,10 @@
+section_id,order_west_to_east,lhrs,from_interchange,from_exit,to_interchange,to_exit,length_km,aadt,summer_adt,winter_adt,design_hour_pct,design_hour_direction_pct,truck_pct,volume_year,data_source,data_classification
+S1,1,47656,Highway 400,359,Keele Street,362,3.050,416100,455500,374800,6,52,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data
+S2,2,47654,Keele Street,362,Dufferin Street,364,1.950,411900,450900,371000,6,50,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data
+S3,3,47652,Dufferin Street,364,Allen Road,365,0.759,425000,422100,408300,9,53,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data
+S4,4,47650,Allen Road,365,Bathurst Street,366,1.400,395300,432700,356000,6,51,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data
+S5,5,47647,Bathurst Street,366,Avenue Road,367,1.080,362900,360400,348600,9,52,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data
+S6,6,47643,Avenue Road,367,Yonge Street,369,1.718,363300,360800,349000,9,53,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data
+S7,7,47642,Yonge Street,369,Bayview Avenue,371,2.031,359100,393100,323400,6,56,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data
+S8,8,47640,Bayview Avenue,371,Leslie Street,373,1.945,351400,349000,337600,9,54,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data
+S9,9,47635,Leslie Street,373,Highway 404 / Don Valley Parkway,375,2.018,356100,375300,313300,6,58,8.0,2024,MTO Traffic Volumes 1988-2024 CSV,Official public data

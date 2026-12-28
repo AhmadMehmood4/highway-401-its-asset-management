@@ -1,0 +1,69 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+data/raw/*
+!data/raw/.gitkeep
+data/demo_raw/
+data/reference/downloads/
+database/*.db
+outputs/*
+!outputs/.gitkeep
+database/*.db-journal
+outputs/api_check.txt
+outputs/analysis/
+outputs/figures/
+
+# Project backups and temporary review packages
+Backup*/
+ITS_Update/
+ITS_Excel_Update/
+ITS_Final_Excel_Review/
+ITS_Report_Review/
+*.zip
+
+# Python environment
+*.pyc
+*.pyo
+*.pyd
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Database and raw collection
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+data/raw/*
+!data/raw/.gitkeep
+
+# AutoCAD temporary files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.dsd
+ErrorReports/
+
+# Microsoft Office temporary files
+~$*
+*.tmp
+
+# Previous engineering workbook
+engineering/excel/ITS_Asset_Management_and_Maintenance.xlsx
+engineering/legacy/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Allow published analysis figures
+!/outputs/figures/
+!/outputs/figures/*.png
+!/outputs/figures/*.svg
+

@@ -1,0 +1,340 @@
+{
+  "coverage": {
+    "endpoint": "events",
+    "first_good_utc": "2026-12-23T01:16:06+00:00",
+    "last_good_utc": "2026-12-23T03:26:06+00:00",
+    "hours_observed": 2.17,
+    "expected_polls": 27,
+    "good_polls": 27,
+    "coverage_pct": 100.0,
+    "status": {
+      "saved": 8,
+      "unchanged": 19
+    },
+    "gaps": 0,
+    "gap_hours": 0.0,
+    "gap_list": []
+  },
+  "unique_events": 13,
+  "by_type": {
+    "roadwork": 12,
+    "accidentsAndIncidents": 1
+  },
+  "unique_incidents": 1,
+  "incidents_by_direction": {
+    "Westbound": 1
+  },
+  "incidents_by_subtype": {
+    "Not stated": 1
+  },
+  "incidents_by_hour": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0,
+    "16": 0,
+    "17": 0,
+    "18": 0,
+    "19": 0,
+    "20": 0,
+    "21": 1,
+    "22": 0,
+    "23": 0
+  },
+  "incidents_in_hour_chart": 1,
+  "incidents_began_before_collection": 0,
+  "incidents_by_day": {
+    "Tue Dec 22": 1
+  },
+  "incident_status": {
+    "ended_within_window": 1,
+    "started_before_collection": 0,
+    "still_active": 0
+  },
+  "observed_duration_min": {
+    "n": 1,
+    "median": 47.5,
+    "p90": 47.5,
+    "max": 47.5
+  },
+  "located_by": {
+    "polyline": 10,
+    "coordinates": 3
+  },
+  "overlaps": [
+    {
+      "incident": "359340",
+      "work": "357717",
+      "section_id": "S1"
+    },
+    {
+      "incident": "359340",
+      "work": "357718",
+      "section_id": "S1"
+    },
+    {
+      "incident": "359340",
+      "work": "357719",
+      "section_id": "S1"
+    },
+    {
+      "incident": "359340",
+      "work": "357720",
+      "section_id": "S1"
+    },
+    {
+      "incident": "359340",
+      "work": "357721",
+      "section_id": "S1"
+    },
+    {
+      "incident": "359340",
+      "work": "357724",
+      "section_id": "S1"
+    },
+    {
+      "incident": "359340",
+      "work": "357725",
+      "section_id": "S1"
+    },
+    {
+      "incident": "359340",
+      "work": "357726",
+      "section_id": "S1"
+    }
+  ],
+  "peak": {
+    "max_concurrent_incidents": 1,
+    "at_utc": "2026-12-23T02:31:06+00:00",
+    "mean_active_incidents_by_hour": {
+      "20": 0.0,
+      "21": 0.5,
+      "22": 0.667
+    }
+  },
+  "rates_shown": false,
+  "by_section": [
+    {
+      "section_id": "S1",
+      "section": "Highway 400 to Keele Street",
+      "length_km": 3.05,
+      "winter_adt": 374800,
+      "incidents": 1,
+      "incidents_eb": 0,
+      "incidents_wb": 1,
+      "roadwork": 8,
+      "closure_events": 0,
+      "incidents_per_km": 0.33
+    },
+    {
+      "section_id": "S2",
+      "section": "Keele Street to Dufferin Street",
+      "length_km": 1.95,
+      "winter_adt": 371000,
+      "incidents": 0,
+      "incidents_eb": 0,
+      "incidents_wb": 0,
+      "roadwork": 8,
+      "closure_events": 0,
+      "incidents_per_km": 0.0
+    },
+    {
+      "section_id": "S3",
+      "section": "Dufferin Street to Allen Road",
+      "length_km": 0.759,
+      "winter_adt": 408300,
+      "incidents": 0,
+      "incidents_eb": 0,
+      "incidents_wb": 0,
+      "roadwork": 9,
+      "closure_events": 1,
+      "incidents_per_km": 0.0
+    },
+    {
+      "section_id": "S4",
+      "section": "Allen Road to Bathurst Street",
+      "length_km": 1.4,
+      "winter_adt": 356000,
+      "incidents": 0,
+      "incidents_eb": 0,
+      "incidents_wb": 0,
+      "roadwork": 8,
+      "closure_events": 0,
+      "incidents_per_km": 0.0
+    },
+    {
+      "section_id": "S5",
+      "section": "Bathurst Street to Avenue Road",
+      "length_km": 1.08,
+      "winter_adt": 348600,
+      "incidents": 0,
+      "incidents_eb": 0,
+      "incidents_wb": 0,
+      "roadwork": 10,
+      "closure_events": 0,
+      "incidents_per_km": 0.0
+    },
+    {
+      "section_id": "S6",
+      "section": "Avenue Road to Yonge Street",
+      "length_km": 1.718,
+      "winter_adt": 349000,
+      "incidents": 0,
+      "incidents_eb": 0,
+      "incidents_wb": 0,
+      "roadwork": 10,
+      "closure_events": 0,
+      "incidents_per_km": 0.0
+    },
+    {
+      "section_id": "S7",
+      "section": "Yonge Street to Bayview Avenue",
+      "length_km": 2.031,
+      "winter_adt": 323400,
+      "incidents": 0,
+      "incidents_eb": 0,
+      "incidents_wb": 0,
+      "roadwork": 10,
+      "closure_events": 1,
+      "incidents_per_km": 0.0
+    },
+    {
+      "section_id": "S8",
+      "section": "Bayview Avenue to Leslie Street",
+      "length_km": 1.945,
+      "winter_adt": 337600,
+      "incidents": 0,
+      "incidents_eb": 0,
+      "incidents_wb": 0,
+      "roadwork": 9,
+      "closure_events": 0,
+      "incidents_per_km": 0.0
+    },
+    {
+      "section_id": "S9",
+      "section": "Leslie Street to Highway 404 / Don Valley Parkway",
+      "length_km": 2.018,
+      "winter_adt": 313300,
+      "incidents": 0,
+      "incidents_eb": 0,
+      "incidents_wb": 0,
+      "roadwork": 9,
+      "closure_events": 0,
+      "incidents_per_km": 0.0
+    }
+  ],
+  "generated_utc": "2026-12-23T14:08:40+00:00",
+  "log_rows_skipped": 0,
+  "geometry_problems": [],
+  "relocated_by_extent": {
+    "checked": 37,
+    "added": 9,
+    "removed": 1,
+    "moved": 0,
+    "no_polyline": 13
+  },
+  "geometry": [
+    {
+      "name": "Highway 400",
+      "exit": 359,
+      "latitude": 43.716648,
+      "longitude": -79.510735,
+      "method": "cameras (3)"
+    },
+    {
+      "name": "Keele Street",
+      "exit": 362,
+      "latitude": 43.722193,
+      "longitude": -79.480319,
+      "method": "cameras (3)"
+    },
+    {
+      "name": "Dufferin Street",
+      "exit": 364,
+      "latitude": 43.727321,
+      "longitude": -79.457846,
+      "method": "cameras (1)"
+    },
+    {
+      "name": "Allen Road",
+      "exit": 365,
+      "latitude": 43.730961,
+      "longitude": -79.448508,
+      "method": "cameras (2)"
+    },
+    {
+      "name": "Bathurst Street",
+      "exit": 366,
+      "latitude": 43.735352,
+      "longitude": -79.433727,
+      "method": "cameras (1)"
+    },
+    {
+      "name": "Avenue Road",
+      "exit": 367,
+      "latitude": 43.744189,
+      "longitude": -79.419501,
+      "method": "cameras (2)"
+    },
+    {
+      "name": "Yonge Street",
+      "exit": 369,
+      "latitude": 43.755442,
+      "longitude": -79.40403,
+      "method": "cameras (2)"
+    },
+    {
+      "name": "Bayview Avenue",
+      "exit": 371,
+      "latitude": 43.763765,
+      "longitude": -79.381006,
+      "method": "cameras (2)"
+    },
+    {
+      "name": "Leslie Street",
+      "exit": 373,
+      "latitude": 43.76567,
+      "longitude": -79.362659,
+      "method": "cameras (1)"
+    },
+    {
+      "name": "Highway 404 / DVP",
+      "exit": 375,
+      "latitude": 43.766897,
+      "longitude": -79.338376,
+      "method": "cameras (2)"
+    }
+  ],
+  "line_length_km": 15.332,
+  "cameras_on_401": 226,
+  "cameras_in_corridor": 17,
+  "camera_spacing": {
+    "cameras": 17,
+    "mean_km": 0.899,
+    "max_km": 1.268,
+    "min_km": 0.183
+  },
+  "camera_criticality": {
+    "High": 1,
+    "Medium": 9,
+    "Low": 7
+  },
+  "road_conditions_latest": {
+    "Bare and dry road": 18,
+    "Bare and wet road": 1
+  },
+  "cameras_retrieved": "Dec 22, 2026",
+  "figure_problems": []
+}

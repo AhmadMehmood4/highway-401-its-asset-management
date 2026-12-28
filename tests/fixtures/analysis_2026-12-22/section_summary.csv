@@ -1,0 +1,10 @@
+﻿section_id,section,length_km,winter_adt,incidents,incidents_eb,incidents_wb,roadwork,closure_events,incidents_per_km
+S1,Highway 400 to Keele Street,3.05,374800,1,0,1,8,0,0.33
+S2,Keele Street to Dufferin Street,1.95,371000,0,0,0,8,0,0.0
+S3,Dufferin Street to Allen Road,0.759,408300,0,0,0,9,1,0.0
+S4,Allen Road to Bathurst Street,1.4,356000,0,0,0,8,0,0.0
+S5,Bathurst Street to Avenue Road,1.08,348600,0,0,0,10,0,0.0
+S6,Avenue Road to Yonge Street,1.718,349000,0,0,0,10,0,0.0
+S7,Yonge Street to Bayview Avenue,2.031,323400,0,0,0,10,1,0.0
+S8,Bayview Avenue to Leslie Street,1.945,337600,0,0,0,9,0,0.0
+S9,Leslie Street to Highway 404 / Don Valley Parkway,2.018,313300,0,0,0,9,0,0.0

@@ -1,0 +1,26 @@
+[
+  {
+    "ID": 910001,
+    "SourceId": "SIM-910001",
+    "Organization": "SIMULATED",
+    "RoadwayName": "401",
+    "DirectionOfTravel": "Both Directions",
+    "Description": "[SIMULATED] Bridge rehabilitation near Avenue Road",
+    "Reported": 1794908000,
+    "LastUpdated": 1797413600,
+    "StartDate": 1794908000,
+    "PlannedEndDate": 1805276000,
+    "LanesAffected": "No Data",
+    "Latitude": null,
+    "Longitude": null,
+    "LatitudeSecondary": null,
+    "LongitudeSecondary": null,
+    "EventType": "roadwork",
+    "IsFullClosure": false,
+    "Comment": null,
+    "EncodedPolyline": null,
+    "Recurrence": null,
+    "RecurrenceSchedules": null,
+    "LinkId": null
+  }
+]

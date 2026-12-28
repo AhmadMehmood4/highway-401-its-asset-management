@@ -1,0 +1,51 @@
+asset_id,asset_type,asset_name,section_id,direction,lhrs,lhrs_offset_km,parent_asset_id,install_year,length_km,operational_status,criticality,data_classification
+CAB-S1-01,Roadside cabinet,"Roadside cabinet, Highway 400 to Keele Street",S1,Both,47656,1.6,,2018,,Operational,5,Conceptual proposed infrastructure
+CAB-S2-01,Roadside cabinet,"Roadside cabinet, Keele Street to Dufferin Street",S2,Both,47654,0.9,,2024,,Operational,5,Conceptual proposed infrastructure
+CAB-S4-01,Roadside cabinet,"Roadside cabinet, Allen Road to Bathurst Street",S4,Both,47650,0.7,,2019,,Operational,4,Conceptual proposed infrastructure
+CAB-S6-01,Roadside cabinet,"Roadside cabinet, Avenue Road to Yonge Street",S6,Both,47643,0.8,,2008,,Out of service,4,Conceptual proposed infrastructure
+CAB-S7-01,Roadside cabinet,"Roadside cabinet, Yonge Street to Bayview Avenue",S7,Both,47642,1.0,,2024,,Operational,4,Conceptual proposed infrastructure
+CAB-S8-01,Roadside cabinet,"Roadside cabinet, Bayview Avenue to Leslie Street",S8,Both,47640,0.95,,2010,,Operational,4,Conceptual proposed infrastructure
+CAB-S9-01,Roadside cabinet,"Roadside cabinet, Leslie Street to Highway 404 / Don Valley Parkway",S9,Both,47635,1.1,,2018,,Operational,4,Conceptual proposed infrastructure
+NSW-S1-01,Network switch,"Network switch, Highway 400 to Keele Street",S1,Both,47656,1.6,CAB-S1-01,2021,,Operational,5,Conceptual proposed infrastructure
+NSW-S2-01,Network switch,"Network switch, Keele Street to Dufferin Street",S2,Both,47654,0.9,CAB-S2-01,2015,,Degraded,5,Conceptual proposed infrastructure
+NSW-S4-01,Network switch,"Network switch, Allen Road to Bathurst Street",S4,Both,47650,0.7,CAB-S4-01,2015,,Out of service,4,Conceptual proposed infrastructure
+NSW-S6-01,Network switch,"Network switch, Avenue Road to Yonge Street",S6,Both,47643,0.8,CAB-S6-01,2015,,Out of service,4,Conceptual proposed infrastructure
+NSW-S7-01,Network switch,"Network switch, Yonge Street to Bayview Avenue",S7,Both,47642,1.0,CAB-S7-01,2015,,Degraded,4,Conceptual proposed infrastructure
+NSW-S8-01,Network switch,"Network switch, Bayview Avenue to Leslie Street",S8,Both,47640,0.95,CAB-S8-01,2015,,Degraded,4,Conceptual proposed infrastructure
+NSW-S9-01,Network switch,"Network switch, Leslie Street to Highway 404 / Don Valley Parkway",S9,Both,47635,1.1,CAB-S9-01,2015,,Degraded,4,Conceptual proposed infrastructure
+UPS-S1-01,Uninterruptible power supply,"Uninterruptible power supply, Highway 400 to Keele Street",S1,Both,47656,1.6,CAB-S1-01,2020,,Operational,4,Conceptual proposed infrastructure
+UPS-S2-01,Uninterruptible power supply,"Uninterruptible power supply, Keele Street to Dufferin Street",S2,Both,47654,0.9,CAB-S2-01,2021,,Operational,4,Conceptual proposed infrastructure
+UPS-S4-01,Uninterruptible power supply,"Uninterruptible power supply, Allen Road to Bathurst Street",S4,Both,47650,0.7,CAB-S4-01,2019,,Operational,3,Conceptual proposed infrastructure
+UPS-S7-01,Uninterruptible power supply,"Uninterruptible power supply, Yonge Street to Bayview Avenue",S7,Both,47642,1.0,CAB-S7-01,2020,,Operational,3,Conceptual proposed infrastructure
+UPS-S9-01,Uninterruptible power supply,"Uninterruptible power supply, Leslie Street to Highway 404 / Don Valley Parkway",S9,Both,47635,1.1,CAB-S9-01,2019,,Degraded,3,Conceptual proposed infrastructure
+PWR-S1-01,Power supply pedestal,"Power supply pedestal, Highway 400 to Keele Street",S1,Both,47656,1.62,,2014,,Operational,5,Conceptual proposed infrastructure
+PWR-S4-01,Power supply pedestal,"Power supply pedestal, Allen Road to Bathurst Street",S4,Both,47650,0.72,,2015,,Operational,4,Conceptual proposed infrastructure
+PWR-S7-01,Power supply pedestal,"Power supply pedestal, Yonge Street to Bayview Avenue",S7,Both,47642,1.02,,1999,,Degraded,4,Conceptual proposed infrastructure
+PWR-S9-01,Power supply pedestal,"Power supply pedestal, Leslie Street to Highway 404 / Don Valley Parkway",S9,Both,47635,1.12,,2013,,Operational,4,Conceptual proposed infrastructure
+CAM-S1-01,CCTV camera,"CCTV camera, Highway 400 to Keele Street",S1,Eastbound,47656,2.4,CAB-S1-01,2023,,Operational,4,Conceptual proposed infrastructure
+CAM-S2-01,CCTV camera,"CCTV camera, Keele Street to Dufferin Street",S2,Westbound,47654,1.1,CAB-S2-01,2017,,Operational,4,Conceptual proposed infrastructure
+CAM-S3-01,CCTV camera,"CCTV camera, Dufferin Street to Allen Road",S3,Westbound,47652,0.4,CAB-S4-01,2022,,Operational,4,Conceptual proposed infrastructure
+CAM-S4-01,CCTV camera,"CCTV camera, Allen Road to Bathurst Street",S4,Eastbound,47650,0.5,CAB-S4-01,2020,,Operational,3,Conceptual proposed infrastructure
+CAM-S5-01,CCTV camera,"CCTV camera, Bathurst Street to Avenue Road",S5,Eastbound,47647,0.6,CAB-S4-01,2018,,Operational,3,Conceptual proposed infrastructure
+CAM-S6-01,CCTV camera,"CCTV camera, Avenue Road to Yonge Street",S6,Eastbound,47643,0.5,CAB-S6-01,2023,,Operational,3,Conceptual proposed infrastructure
+CAM-S7-01,CCTV camera,"CCTV camera, Yonge Street to Bayview Avenue",S7,Eastbound,47642,1.3,CAB-S7-01,2017,,Operational,3,Conceptual proposed infrastructure
+CAM-S8-01,CCTV camera,"CCTV camera, Bayview Avenue to Leslie Street",S8,Westbound,47640,0.6,CAB-S8-01,2018,,Degraded,3,Conceptual proposed infrastructure
+CAM-S9-01,CCTV camera,"CCTV camera, Leslie Street to Highway 404 / Don Valley Parkway",S9,Eastbound,47635,0.7,CAB-S9-01,2019,,Degraded,3,Conceptual proposed infrastructure
+VDS-S1-01,Vehicle detection station,"Vehicle detection station, Highway 400 to Keele Street",S1,Eastbound,47656,0.8,CAB-S1-01,2022,,Operational,4,Conceptual proposed infrastructure
+VDS-S2-01,Vehicle detection station,"Vehicle detection station, Keele Street to Dufferin Street",S2,Eastbound,47654,0.5,CAB-S2-01,2023,,Operational,4,Conceptual proposed infrastructure
+VDS-S3-01,Vehicle detection station,"Vehicle detection station, Dufferin Street to Allen Road",S3,Eastbound,47652,0.3,CAB-S2-01,2024,,Operational,4,Conceptual proposed infrastructure
+VDS-S4-01,Vehicle detection station,"Vehicle detection station, Allen Road to Bathurst Street",S4,Westbound,47650,1.0,CAB-S4-01,2022,,Operational,3,Conceptual proposed infrastructure
+VDS-S5-01,Vehicle detection station,"Vehicle detection station, Bathurst Street to Avenue Road",S5,Westbound,47647,0.3,CAB-S4-01,2015,,Degraded,3,Conceptual proposed infrastructure
+VDS-S6-01,Vehicle detection station,"Vehicle detection station, Avenue Road to Yonge Street",S6,Eastbound,47643,1.2,CAB-S6-01,2024,,Operational,3,Conceptual proposed infrastructure
+VDS-S7-01,Vehicle detection station,"Vehicle detection station, Yonge Street to Bayview Avenue",S7,Westbound,47642,0.6,CAB-S7-01,2022,,Operational,3,Conceptual proposed infrastructure
+VDS-S8-01,Vehicle detection station,"Vehicle detection station, Bayview Avenue to Leslie Street",S8,Eastbound,47640,1.4,CAB-S8-01,2020,,Operational,3,Conceptual proposed infrastructure
+VDS-S9-01,Vehicle detection station,"Vehicle detection station, Leslie Street to Highway 404 / Don Valley Parkway",S9,Eastbound,47635,1.6,CAB-S9-01,2016,,Out of service,3,Conceptual proposed infrastructure
+VMS-S1-01,Variable message sign,"Variable message sign, Highway 400 to Keele Street",S1,Westbound,47656,2.0,CAB-S1-01,2024,,Operational,5,Conceptual proposed infrastructure
+VMS-S4-01,Variable message sign,"Variable message sign, Allen Road to Bathurst Street",S4,Eastbound,47650,0.9,CAB-S4-01,2023,,Operational,4,Conceptual proposed infrastructure
+VMS-S7-01,Variable message sign,"Variable message sign, Yonge Street to Bayview Avenue",S7,Westbound,47642,1.5,CAB-S7-01,2021,,Operational,4,Conceptual proposed infrastructure
+VMS-S9-01,Variable message sign,"Variable message sign, Leslie Street to Highway 404 / Don Valley Parkway",S9,Eastbound,47635,1.4,CAB-S9-01,2024,,Operational,4,Conceptual proposed infrastructure
+QWS-S1-01,Queue warning sign,"Queue warning sign, Highway 400 to Keele Street",S1,Westbound,47656,1.2,CAB-S1-01,2016,,Operational,5,Conceptual proposed infrastructure
+QWS-S8-01,Queue warning sign,"Queue warning sign, Bayview Avenue to Leslie Street",S8,Westbound,47640,1.1,CAB-S8-01,2010,,Degraded,4,Conceptual proposed infrastructure
+FOC-S1-01,Fibre-optic cable,"Fibre-optic cable, Highway 400 to Keele Street",S1,Both,47656,0.0,,2004,5.759,Operational,5,Conceptual proposed infrastructure
+FOC-S4-01,Fibre-optic cable,"Fibre-optic cable, Allen Road to Bathurst Street",S4,Both,47650,0.0,,2018,4.198,Operational,5,Conceptual proposed infrastructure
+FOC-S7-01,Fibre-optic cable,"Fibre-optic cable, Yonge Street to Bayview Avenue",S7,Both,47642,0.0,,2024,5.994,Operational,5,Conceptual proposed infrastructure

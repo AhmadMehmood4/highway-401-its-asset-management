@@ -1,0 +1,14 @@
+[
+  {
+    "LocationDescription": "[SIMULATED] Highway 401 through Toronto",
+    "Condition": [
+      "Bare and wet road"
+    ],
+    "Visibility": "Good",
+    "Drifting": null,
+    "Region": "Central",
+    "RoadwayName": "401",
+    "EncodedPolyline": null,
+    "LastUpdated": 1797500000
+  }
+]

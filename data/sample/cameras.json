@@ -1,0 +1,21 @@
+[
+  {
+    "Id": 930001,
+    "Source": "SIMULATED",
+    "SourceId": "SIM-C1",
+    "Roadway": "Highway 401",
+    "Direction": "Unknown",
+    "Latitude": null,
+    "Longitude": null,
+    "Location": "[SIMULATED] Sample camera record",
+    "SortOrder": 0,
+    "Views": [
+      {
+        "Id": 1,
+        "Url": "https://example.com/none.jpg",
+        "Status": "Enabled",
+        "Description": ""
+      }
+    ]
+  }
+]

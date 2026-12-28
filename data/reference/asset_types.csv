@@ -1,0 +1,10 @@
+asset_type,code,service_life_years,life_basis,capital_usd2020,capital_basis,om_usd,om_basis,avg_power_w,safety_impact,inspection_months,inspection_basis,pm_activity,pm_hours,unit
+CCTV camera,CAM,10,[R1] 10 years; survey average 12 [R4],15000,[R1] range 2310 to 20000,1200,[R1] range 290 to 1680,50,3,6,[R5] pole level every 6 months,"Clean housing glass, test pan-tilt-zoom, check connectors",2,each
+Vehicle detection station,VDS,10,[R1] 10 years; survey average 8 [R4],8000,[R1] microwave on corridor: range 5390 to 9670,400,[R1] range 70 to 430,15,3,12,Judgement,"Check alignment, verify counts against video",2,each
+Variable message sign,VMS,15,[R2] 10 years; survey average 16 [R4],140000,"[R1] sign with installation: range 39270 to 145500, structure excluded",4910,[R1] 4910,500,4,12,[R5] annually at the sign,"Clean face and photocell, change filters, test display",6,each
+Queue warning sign,QWS,15,Judgement: same as message sign,40000,[R1] low end of sign range,2500,Judgement,100,5,12,Judgement: same as message sign,"Test activation, clean face, check controller",3,each
+Roadside cabinet,CAB,20,Judgement,12000,Judgement,600,Judgement,150,4,3,[R5] cabinet level every 3 months,"Change filter, check heater, fan, seals and grounding",2,each
+Network switch,NSW,10,Judgement,3000,Judgement,200,Judgement,30,3,12,Judgement,"Check port errors, back up configuration, clean",1,each
+Uninterruptible power supply,UPS,10,Judgement,4000,Judgement,400,Judgement,40,3,12,[R5] batteries annually,"Measure battery voltages, run load test",2,each
+Power supply pedestal,PWR,25,Judgement,15000,Judgement,300,Judgement,0,4,12,Judgement,"Inspect connections, test ground fault protection",3,each
+Fibre-optic cable,FOC,20,[R3] 20 years; survey average 20 [R4],62000,"[R3] range 6320 to 163030 per mile, using 100000",1300,[R3] range 1170 to 2920 per mile,0,4,12,Judgement,"Test attenuation, inspect handholes",8,per km

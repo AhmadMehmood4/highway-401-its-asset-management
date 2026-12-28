@@ -1,0 +1,53 @@
+# Collector settings. Intervals are in minutes.
+# Ontario 511 documents a limit of 10 calls per 60 seconds. We stay below it.
+
+[api]
+base_url = "https://511on.ca/api"
+timeout_seconds = 30
+max_attempts = 4            # first try plus three retries
+backoff_base_seconds = 5    # waits of about 5, 10 and 20 seconds
+max_calls = 8
+per_seconds = 60
+
+[storage]
+raw_dir = "data/raw"
+live_database = "database/highway401.db"
+database_refresh_minutes = 30   # how often the collector rebuilds the SQLite file
+
+# roadway: keep only records on this highway. Leave it out to keep everything.
+#   Highway 401 is kept whole, so the corridor can be widened later.
+# retention: "history" keeps every change; "latest" keeps only the newest copy.
+#   511 confirmed by email that storing closure information is permitted.
+#   Events and construction hold closures, so they keep history.
+#   The others keep only the latest copy until storage of them is confirmed.
+
+# path: taken from the endpoint pages at https://511on.ca/developers/doc
+# Road conditions is version 3. The others are version 2.
+[endpoints.events]
+path = "v2/get/event"
+interval_minutes = 5
+roadway = "401"
+retention = "history"
+
+[endpoints.construction]
+path = "v2/get/constructionprojects"
+interval_minutes = 60
+roadway = "401"
+retention = "history"
+
+[endpoints.road_conditions]
+path = "v3/get/roadconditions"
+interval_minutes = 30
+roadway = "401"
+retention = "latest"
+
+[endpoints.alerts]
+path = "v2/get/alerts"
+interval_minutes = 30
+retention = "latest"
+
+[endpoints.cameras]
+path = "v2/get/cameras"
+interval_minutes = 1440
+roadway = "401"
+retention = "latest"
